@@ -1,0 +1,8 @@
+{
+  "name": "Tracker",
+  "description": "An ethereal, high-fidelity productivity ecosystem designed for deep work, habit mastery, and AI-driven growth.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
